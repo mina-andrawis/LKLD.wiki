@@ -1,0 +1,1 @@
+Welcome to the LKLD wiki, for the Software Engineering Capstone Project titled Lion Kingdom: Liberation Delta!
